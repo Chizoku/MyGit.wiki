@@ -88,7 +88,7 @@ The following table lists the status and error codes related to this request.
 
 ## Code example
 
-The following code samples shows how to use the surfreport endpoint to get the surf height for a specific beach.
+The code samples below show how to use the surfreport endpoint to get the surf height for a specific beach.
 
 ```html
 <!DOCTYPE html>
